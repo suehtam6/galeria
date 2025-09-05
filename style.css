@@ -1,0 +1,114 @@
+
+/* RESET CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+body{
+    background-image: linear-gradient(to right, green, rgb(150, 223, 25), rgba(241, 226, 7, 0.911));
+}
+h1{
+    font-size: 50px;
+    font-family: sans-serif;
+    font-weight: 50px;
+    color: white;
+    text-align: center;
+    margin: 10px;
+    border: solid gold 4px;
+    background-image: linear-gradient(to right, blue, purple);
+    
+    
+}
+h1:hover{
+    color: yellow;
+    padding: 10px 25px;
+    transition: 0.5s;
+    background-color: azure;
+    border: solid black 4px;
+    background-image: linear-gradient(to right, red,pink);
+    
+    
+}
+
+
+
+.Ester{
+    height: 200px;
+    width: 200px;
+    border: solid palevioletred 4px;
+    margin-bottom: 5px;
+    
+}
+
+.Ester:hover{
+
+    padding: 10px 10px;
+    transition: 2s;
+    border: solid black 4px;
+    background-image: linear-gradient(to right, green, red);
+    transform: rotate(360deg);
+
+
+}
+
+div{
+    display:flex;
+    justify-content: space-around;
+
+}
+.pokemon img{
+   
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+    filter: blur(5px);
+
+}
+
+.pokemon{
+    text-align: center;
+    color: black;
+    
+}
+
+a{
+    color: black;
+    border: solid black 4px;
+    background-image: linear-gradient(to right, aqua, yellow, red);
+    text-decoration: none;
+ }
+
+ .pokemon :hover {
+
+    background-image: linear-gradient(to right,  red, aqua, yellow);
+   filter: blur();
+    
+ }
+
+
+ img{
+    border: solid black 4px;
+ }
+
+ img:hover{
+
+    transition: 2s;
+    transform: rotate(360deg);
+    
+ }
+
+ h2{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+
+ }
+ 
